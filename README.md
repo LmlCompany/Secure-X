@@ -6,10 +6,15 @@ Antivirus pour Windows
 # Conditions générales d’utilisation et contrat de licence utilisateur final (CLUF)
 
 **Éditeur :** LmlCompany
+
 **Logiciel :** Secure X
-**Version du document :** 1.0
+
+**Version du document :** 1.9
+
 **Date d'entrée en vigueur :** 8 novembre 2026
-**Système d'exploitation pris en charge :** Microsoft Windows 11 exclusivement.
+
+**Système d'exploitation pris en charge :** Microsoft Windows 10 / 11 exclusivement.
+
 **Nom du projet global:** Wexus Project
 
 ---
@@ -51,17 +56,16 @@ Secure X est exclusivement conçu pour fonctionner sur les appareils équipés d
 
 L'utilisation de Secure X est limitée aux systèmes suivants :
 
-- Microsoft Windows 11 Famille.
-- Microsoft Windows 11 Professionnel.
-- Microsoft Windows 11 Entreprise.
-- Microsoft Windows 11 Éducation.
-- Autres éditions officielles de Windows 11, sous réserve de compatibilité.
+- Microsoft Windows 10 / 11 Famille.
+- Microsoft Windows 10 / 11 Professionnel.
+- Microsoft Windows 10 / 11 Entreprise.
+- Microsoft Windows 10 / 11 Éducation.
+- Autres éditions officielles de Windows 10 / 11, sous réserve de compatibilité.
 
 **2.2. Systèmes non pris en charge**
 
 Secure X n'est pas disponible et n'est pas officiellement pris en charge sur :
 
-- Windows 10.
 - Windows 8 et Windows 8.1.
 - Windows 7.
 - Windows Vista et versions antérieures.
