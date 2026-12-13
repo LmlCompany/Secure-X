@@ -9,9 +9,9 @@ Antivirus pour Windows
 
 **Logiciel :** Secure X
 
-**Version du document :** 1.9
+**Version du document :** 1.16.2
 
-**Date d'entrée en vigueur :** 8 novembre 2026
+**Date d'entrée en vigueur :** 13 décembre 2026
 
 **Système d'exploitation pris en charge :** Microsoft Windows 10 / 11 exclusivement.
 
